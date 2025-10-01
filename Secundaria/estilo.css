@@ -1,0 +1,177 @@
+ul.botones {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin: 0;
+list-style: none;}
+a.boton {
+  /* Propiedades de Contorno y Texto */
+  position: relative; /* Esencial para que overflow: hidden funcione */
+  padding: 10px 20px; /* Tamaño que ya usabas */
+  font-size: 16px; 
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden; /* ESENCIAL: oculta el relleno líquido */
+  margin: 0 30px; 
+  transition: all 0.3s ease;
+
+  /* Colores iniciales */
+  background: none; /* Fondo transparente para ver el color del nav */
+  border: 2px solid black; /* Borde del color de tu header/footer */
+  color: black; /* Texto del mismo color del borde */
+}
+a.liquid {
+  /* --p y --t son variables CSS que controlan la animación */
+  background: linear-gradient(#1068c0 0 0) no-repeat calc(200% - var(--p, 0%))
+    100% / 200% var(--p, 0.2em);
+  transition: 0.3s var(--t, 0s),
+    background-position 0.3s calc(0.3s - var(--t, 0s));
+}
+
+/* 3. Estilos al pasar el mouse */
+a.liquid:hover {
+  /* Al hacer hover, se activa el relleno líquido (--p: 100%) */
+  --p: 100%;
+  --t: 0.3s;
+  color: white; /* El color del texto cambia a blanco cuando el botón está lleno */
+}
+a.boton:hover {
+  background-color: #bdbdbd;}
+header {
+  background-color: #1068c0;
+  color: black;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 40px;
+  font-weight: bold;}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background-color:#4d9dd2;
+  padding: 15px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: black;}
+.seccion {
+  background-color: #e0e0e0;
+  height: 160px;
+  margin: 20px 40px;
+  border-radius: 10px;}
+footer {
+  background-color: #1068c0;
+  color: black;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 16px;}
+  .seccion {
+  margin-top: 40px;     
+  margin-left: 60px;   
+  margin-right: 40px;  
+  padding: 20px;
+  border-radius: 8px;
+  text-align: justify;}
+  
+  .logo-unc {
+    
+    width: 80px; 
+    height: auto;
+
+   
+    position: absolute; 
+    top: 20px;   
+    right: 20px; 
+}
+   h2 {
+  font-weight: bold;
+  font-size: 30px;
+} 
+body {
+	margin: 0;
+  padding: 0;
+  background-color:#4d9dd2;
+}
+.snow {
+	position: absolute;
+	top: 0;
+	left: 0;
+  background: linear-gradient(transparent,rgba(#000, 0.5)),
+    linear-gradient(to right,#224,#336,#224);
+}
+#hero {
+  position: fixed; /* Asegura que el video cubra toda la pantalla */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -2; /* Envía el contenedor del video detrás de todo */
+}
+
+#hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.capa {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Aumentamos la opacidad del color negro para suavizar el video. */
+  background-color: rgba(0, 0, 0, 0.7); /* Antes era casi transparente (negro con 70% de opacidad) */
+  z-index: -1; /* Se coloca encima del video pero debajo del contenido */
+}
+
+/* 2. Estilos para el Contenido Principal (para que la lista se vea) */
+.contenido-principal {
+  /* ... (código anterior) ... */
+  max-width: 1000px; /* Aumenta el ancho máximo del contenedor para que la lista sea más grande */
+  margin: 50px auto; 
+  padding: 30px; /* Aumenta el padding interno */
+  background-color: white; 
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+  /* Agregamos esta línea para centrar horizontalmente la lista si aún no está centrada */
+  text-align: center;
+  text: size 100px; ; 
+}
+
+/* Además, asegúrate de que el ul tenga un ancho definido para que los elementos internos se centren */
+.contenido-principal ul {
+    width: 100%;
+    margin: 0 auto; /* Centra la lista desordenada dentro del contenedor principal */
+}
+.contenido-principal img {
+  display: block;
+  max-width: 90%; /* Se adapta al contenedor sin desbordarse */
+  height: auto;
+  margin: 20px auto; /* Centra horizontalmente */
+  border-radius: 10px; /* Opcional: bordes redondeados */
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f2f2f2; /* Gris suave */
+  font-size: 18px; /* Tamaño base más grande */
+  color: #222; /* Texto más oscuro por defecto */
+}
+h1 {
+  font-size: 42px; /* Más grande */
+  color: #000000;  /* Negro puro */
+  text-align: center;
+  margin-top: 40px;
+}
+.integrante {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-size: 20px;}

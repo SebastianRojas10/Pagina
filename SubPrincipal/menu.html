@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Portafolio Sebastián Jaren Rojas Castillo</title>
+  <link rel="stylesheet" href="diseños.css">
+
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <script>
+    alert("Bienvenido a la última parte de esta página");
+    console.log("Esto aparece en la consola del navegador");
+  </script>
+  <header>
+    Sebastián Jaren Rojas Castillo
+  </header>
+<img src="C:/Users/Sebastián/Downloads/Modelo/Secundaria/UNDC.png" alt="Logo Universidad Nacional de Cañete" class="logo-unc">
+<button class="abrir-modal" onclick="mostrarModal()">Mostrar menú></button>
+
+<div class="modal" id="miModal">
+  <div class="contenido-modal">
+    <div class="titulo">Escoge una categoría</div>
+   <div class="botones-opcion">
+  <button onclick="location.href='https://www.facebook.com/Unicanete.peru'">Institucionalidad</button>
+  <button onclick="location.href='https://www.facebook.com/undcdeportes'">Deportes</button>
+  <button onclick="location.href='https://www.facebook.com/search/top?q=elenco%20de%20danzas%20afroperuanas%20undc%20-%20p%C3%A1gina%20oficial'">Cultura</button>
+  <button onclick="location.href='https://www.facebook.com/FIUNDC'">Facultad de Ingeniería</button>
+</div>
+    <div class="cerrar">
+      <button onclick="cerrarModal()">Cerrar</button>
+    </div>
+  </div>
+</div>
+  <div class="seccion">
+     <h2>Dirección de correos electrónicos</h2>
+     <p>Correo electrónico: <br>
+      <br>
+      2411020187@undc.edu.pe  <br>
+      <br>
+      sebastianrc1012@gmail.com
+     </p>
+  </div>
+  <div class="seccion">
+    <h2>Teléfonos</h2>
+    <ul><li>+51 925188534</li>
+    <li>910760534</li></ul>
+    
+
+  </div>
+  <div class="seccion">
+    <h2>Redes Sociales</h2>
+    <ul><li>Facebook: Sebastian Rojas </li>
+    <li>Instragram: SebastianRojas1012 </li></ul>
+
+  </div>
+
+
+  <footer>
+    <h2>Desarrollo Web Full Stack</h2>
+ 
+  </footer>
+  <script>
+function mostrarModal() {
+  document.getElementById("miModal").style.display = "flex";
+}
+
+function cerrarModal() {
+  document.getElementById("miModal").style.display = "none";
+}
+
+function seleccionar(opcion) {
+  alert("Has seleccionado: " + opcion);
+  cerrarModal();
+}
+</script>
+
+</body>
+</html>

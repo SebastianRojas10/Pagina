@@ -1,0 +1,16 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  /* Esta línea es la clave para ocultar la barra de desplazamiento */
+  overflow: hidden; 
+}
+
+/* 2. El contenedor principal que envuelve todo el contenido también debe ser 100% */
+.bg-white {
+  height: 100%;
+  width: 100%;
+}
+.hidden {
+  display: none;
+}
